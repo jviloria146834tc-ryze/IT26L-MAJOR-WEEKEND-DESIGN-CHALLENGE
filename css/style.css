@@ -1,0 +1,478 @@
+:root {
+    --primary: #AD0908;
+    --secondary: #FFB600;
+    --light: #f4f4f4;
+    --dark: #222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.topbar {
+    background: var(--light);
+    color: var(--dark);
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.topbar-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.navbar {
+    position: absolute;
+    top: 31px;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 1px 0;
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 100px;
+}
+
+.logo-text {
+    position:absolute;
+    top: 22px;
+    left: 525px;
+    color: white;
+    font-weight: bold;
+    font-size: 19px;
+    font-family: Ebrima, sans-serif;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+nav ul {
+    position: absolute;
+    top: 40px;
+    left:940px;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--secondary);
+}
+
+.model {
+    display: block;
+    margin: 0 auto;
+    float: left;
+    margin-left: 20px;
+    width: 50%;            
+    max-width: 200px;      
+    height: 669px;          
+    z-index: 100;
+}
+
+.model2 {
+    display: block;
+    margin: 0 auto;
+    float: left;
+    margin-left: 0px;
+    width: 50%;            
+    max-width: 200px;      
+    height: 1175px;          
+    z-index: 100;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-top: 100px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(173, 9, 8, 0.7); /
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 600px;
+}
+
+.hero-top {
+    color: var(--secondary);
+    font-weight: bold;
+    font-family: "Ebrima", sans-serif;
+    letter-spacing: 2px;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-desc {
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 14px 35px;
+    border: 2px solid var(--secondary);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--secondary);
+    color: black;
+}
+
+.btn-governance {
+    display: flex;
+    gap: 20px;
+}
+
+.features {
+    background: var(--light);
+    padding: 150px 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.feature-box {
+    background: white;
+    padding: 40px;
+    border-top: 7px solid var(--primary);
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.feature-box h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.banner-small {
+    height: 350px !important; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-center {
+    position: relative;
+    z-index: 2; 
+    color: white;
+}
+
+.hero-center h1 {
+    font-size: 55px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.trustees {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.trustee-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    margin-top: 50px;
+    align-items: stretch; 
+}
+
+.trustee-card {
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-bottom: 5px solid var(--primary); 
+}
+
+.trustee-card img {
+    width: 100%;
+    height: 350px; 
+    object-fit: cover; 
+}
+
+.trustee-info {
+    padding: 20px;
+    flex-grow: 1; 
+}
+
+.trustee-info h3 {
+    font-size: 14px;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.trustee-info .role {
+    font-weight: bold;
+    font-size: 13px;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.trustee-info .committee {
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.policy-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.policy-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+}
+
+.policy-box {
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa; 
+    padding: 20px 25px;
+    text-decoration: none;
+    color: #333;
+    border-left: 5px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.policy-box:hover {
+    background-color: #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--primary);
+    transform: translateX(5px);
+}
+
+.policy-icon {
+    margin-right: 15px;
+    font-size: 18px;
+    color: var(--primary);
+}
+
+.policy-box p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.report-card {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border-left: 6px solid var(--primary);
+}
+
+.report-icon { font-size: 40px; margin-right: 25px; }
+
+.btn-download {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.college-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 80px 0;
+}
+
+.college-card {
+    background: #fff;
+    transition: transform 0.3s;
+    text-align: left;
+}
+
+.college-banner-box {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.college-banner-box img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.college-info {
+    padding: 25px 0;
+}
+
+.college-info h3 {
+    font-size: 16px;
+    color: var(--dark);
+    margin-bottom: 5px;
+}
+
+.college-info p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+    min-height: 40px; 
+}
+
+.btn-yellow {
+    display: inline-block;
+    background-color: #ffb600; 
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-yellow:hover {
+    background-color: #e6a400;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.college-card:hover {
+    transform: translateY(-5px);
+}
+
+.campus-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.campus-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.image-wrapper {
+    overflow: hidden;
+    height: 200px; 
+}
+
+.campus-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease; 
+}
+
+.campus-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.campus-info h3 {
+    margin: 0;
+    color: var(--primary); 
+}
+
+.campus-card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.campus-card:hover .image-wrapper img {
+    transform: scale(1.1); 
+}
+
+footer {
+    background: var(--primary);
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+
+
